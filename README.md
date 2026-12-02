@@ -52,3 +52,6 @@ That's the minimal version. Before running this for real: The details below appl
 
 **Do I need anything besides `INFRAI_API_KEY`?**  
 No — `python3` and the key. `src/streaming_metrics/metrics_client.py` wraps `metrics.report` in an ordinary HTTPS request, so there is no SDK to install or keep in sync. For a media delivery metrics example that is the entire dependency story.
+
+**Is this meant to be a library?**  
+No — it is a worked example. Lift the parts you need rather than depending on it.
